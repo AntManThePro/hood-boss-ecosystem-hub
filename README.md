@@ -1,6 +1,6 @@
 # Hood Boss | Ecosystem Hub
 
-Role-filtered launchpad for the Hood Boss systems — KEC Training, Field Playbook, Team Lead OS, Team Lead Briefing, QA Brain, Service Manager OS, Cycle Gate, Follow-ups, Scorecard, and KEC Shield. Single-file app, zero external dependencies, no data stored.
+Role-filtered launchpad for the Hood Boss systems — KEC Training, Field Playbook, Team Lead OS, Team Lead Briefing, QA Brain, Service Manager Playbook, Cycle Gate, Follow-ups, Scorecard, and KEC Shield. Single-file app, zero external dependencies, no data stored.
 
 Live: https://hood-boss-ecosystem-hub.netlify.app/
 
@@ -17,6 +17,8 @@ The Technician / Team Lead / QA Inspector / Manager selector only changes which 
 ## Links verified
 
 All 13 outbound links checked live on 2026-11-18: 12 return HTTP 200; Team Lead OS returns 401 by design (private Netlify Team login) and is linked as a directory entry for authorized users.
+
+Service Manager link re-pointed 2026-12-01: the old hood-boss-service-manager-os repo was deleted Nov 28, so the card now links to service-manager-playbook (official copy); verified live on the Netlify site the same day.
 
 ## Links
 
